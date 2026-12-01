@@ -1,0 +1,1 @@
+document.querySelector("#techForm").addEventListener("submit",e=>{e.preventDefault();let f=e.currentTarget.querySelectorAll("input,textarea");let s=encodeURIComponent("TechnoDot сайтынан хабарлама: "+f[0].value);let b=encodeURIComponent(`Аты: ${f[0].value}\nEmail: ${f[1].value}\n\n${f[2].value}`);location.href=`mailto:adlet.ahmetkali@icloud.com?subject=${s}&body=${b}`});
